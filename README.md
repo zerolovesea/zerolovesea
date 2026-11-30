@@ -49,26 +49,26 @@ Sunday                   263 commits         ███░░░░░░░░�
 🕑︎ Time Zone: Asia/Shanghai
 
 💬 Programming Languages: 
-JavaScript               10 hrs 17 mins      ██████░░░░░░░░░░░░░░░░░░░   24.98 % 
-Go                       8 hrs 4 mins        █████░░░░░░░░░░░░░░░░░░░░   19.57 % 
-Python                   6 hrs 47 mins       ████░░░░░░░░░░░░░░░░░░░░░   16.49 % 
-Other                    5 hrs 46 mins       ███░░░░░░░░░░░░░░░░░░░░░░   13.99 % 
-Markdown                 4 hrs 21 mins       ███░░░░░░░░░░░░░░░░░░░░░░   10.56 % 
+JavaScript               7 hrs 8 mins        █████░░░░░░░░░░░░░░░░░░░░   20.88 % 
+Go                       5 hrs 55 mins       ████░░░░░░░░░░░░░░░░░░░░░   17.34 % 
+Other                    5 hrs 52 mins       ████░░░░░░░░░░░░░░░░░░░░░   17.18 % 
+Python                   5 hrs 37 mins       ████░░░░░░░░░░░░░░░░░░░░░   16.45 % 
+Markdown                 4 hrs 1 min         ███░░░░░░░░░░░░░░░░░░░░░░   11.75 % 
 
 🔥 Editors: 
-Codex Vscode             29 hrs 4 mins       ██████████████████░░░░░░░   70.52 % 
-VS Code                  11 hrs 47 mins      ███████░░░░░░░░░░░░░░░░░░   28.59 % 
-Claude Code              22 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.89 % 
+Codex Vscode             22 hrs 8 mins       ████████████████░░░░░░░░░   64.76 % 
+VS Code                  11 hrs 40 mins      █████████░░░░░░░░░░░░░░░░   34.17 % 
+Claude Code              22 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.08 % 
 
 🐱‍💻 Projects: 
-ai_dash_v3               31 hrs 53 mins      ███████████████████░░░░░░   77.34 % 
-Orivox                   5 hrs 23 mins       ███░░░░░░░░░░░░░░░░░░░░░░   13.07 % 
-Brevia                   1 hr 33 mins        █░░░░░░░░░░░░░░░░░░░░░░░░   03.77 % 
-users-zyaztec-downloads  49 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.99 % 
-bang                     30 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.22 % 
+ai_dash_v3               25 hrs 50 mins      ███████████████████░░░░░░   75.59 % 
+Orivox                   5 hrs 13 mins       ████░░░░░░░░░░░░░░░░░░░░░   15.29 % 
+Brevia                   1 hr 33 mins        █░░░░░░░░░░░░░░░░░░░░░░░░   04.55 % 
+bang                     30 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.48 % 
+users-zyaztec-dailywork  28 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.39 % 
 
 💻 Operating System: 
-Mac                      41 hrs 13 mins      █████████████████████████   100.00 % 
+Mac                      34 hrs 11 mins      █████████████████████████   100.00 % 
 ```
 
 **I Mostly Code in Python** 
@@ -84,7 +84,7 @@ SCSS                     1 repo              █░░░░░░░░░░�
 
 
 
- Last Updated on 29/11/2026 07:54:47 UTC
+ Last Updated on 30/11/2026 08:56:50 UTC
 <!--END_SECTION:waka-->
 
 
