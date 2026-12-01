@@ -20,7 +20,7 @@ I'm an Machine Learning engineer enthusiastic about Recommendation system/Rankin
 * Streamlit
 
 <!--START_SECTION:waka-->
-![Code Time](http://img.shields.io/badge/Code%20Time-1%2C306%20hrs%2028%20mins-blue?style=flat)
+![Code Time](http://img.shields.io/badge/Code%20Time-1%2C308%20hrs%2022%20mins-blue?style=flat)
 
 **I'm an Early 🐤** 
 
@@ -49,26 +49,26 @@ Sunday                   263 commits         ███░░░░░░░░�
 🕑︎ Time Zone: Asia/Shanghai
 
 💬 Programming Languages: 
-JavaScript               7 hrs 8 mins        █████░░░░░░░░░░░░░░░░░░░░   20.88 % 
-Go                       5 hrs 55 mins       ████░░░░░░░░░░░░░░░░░░░░░   17.34 % 
-Other                    5 hrs 52 mins       ████░░░░░░░░░░░░░░░░░░░░░   17.18 % 
-Python                   5 hrs 37 mins       ████░░░░░░░░░░░░░░░░░░░░░   16.45 % 
-Markdown                 4 hrs 1 min         ███░░░░░░░░░░░░░░░░░░░░░░   11.75 % 
+JavaScript               8 hrs 12 mins       ██████░░░░░░░░░░░░░░░░░░░   23.88 % 
+Go                       6 hrs 57 mins       █████░░░░░░░░░░░░░░░░░░░░   20.24 % 
+Other                    5 hrs 54 mins       ████░░░░░░░░░░░░░░░░░░░░░   17.17 % 
+CSS                      4 hrs 27 mins       ███░░░░░░░░░░░░░░░░░░░░░░   12.95 % 
+Markdown                 3 hrs 29 mins       ███░░░░░░░░░░░░░░░░░░░░░░   10.14 % 
 
 🔥 Editors: 
-Codex Vscode             22 hrs 8 mins       ████████████████░░░░░░░░░   64.76 % 
-VS Code                  11 hrs 40 mins      █████████░░░░░░░░░░░░░░░░   34.17 % 
-Claude Code              22 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.08 % 
+Codex Vscode             22 hrs 49 mins      █████████████████░░░░░░░░   66.39 % 
+VS Code                  11 hrs 11 mins      ████████░░░░░░░░░░░░░░░░░   32.54 % 
+Claude Code              22 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.07 % 
 
 🐱‍💻 Projects: 
-ai_dash_v3               25 hrs 50 mins      ███████████████████░░░░░░   75.59 % 
-Orivox                   5 hrs 13 mins       ████░░░░░░░░░░░░░░░░░░░░░   15.29 % 
-Brevia                   1 hr 33 mins        █░░░░░░░░░░░░░░░░░░░░░░░░   04.55 % 
-bang                     30 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.48 % 
-users-zyaztec-dailywork  28 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.39 % 
+ai_dash_v3               28 hrs 57 mins      █████████████████████░░░░   84.25 % 
+Orivox                   2 hrs 15 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   06.59 % 
+Brevia                   1 hr 33 mins        █░░░░░░░░░░░░░░░░░░░░░░░░   04.52 % 
+applist-app-link         30 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.47 % 
+bang                     30 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.47 % 
 
 💻 Operating System: 
-Mac                      34 hrs 11 mins      █████████████████████████   100.00 % 
+Mac                      34 hrs 22 mins      █████████████████████████   100.00 % 
 ```
 
 **I Mostly Code in Python** 
@@ -84,7 +84,7 @@ SCSS                     1 repo              █░░░░░░░░░░�
 
 
 
- Last Updated on 30/11/2026 08:56:50 UTC
+ Last Updated on 01/12/2026 16:33:47 UTC
 <!--END_SECTION:waka-->
 
 
