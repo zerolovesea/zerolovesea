@@ -20,26 +20,26 @@ I'm an Machine Learning engineer enthusiastic about Recommendation system/Rankin
 * Streamlit
 
 <!--START_SECTION:waka-->
-![Code Time](http://img.shields.io/badge/Code%20Time-1%2C321%20hrs%2053%20mins-blue?style=flat)
+![Code Time](http://img.shields.io/badge/Code%20Time-1%2C323%20hrs%2054%20mins-blue?style=flat)
 
 **I'm an Early 🐤** 
 
 ```text
-🌞 Morning                493 commits         ██████░░░░░░░░░░░░░░░░░░░   24.61 % 
-🌆 Daytime                677 commits         ████████░░░░░░░░░░░░░░░░░   33.80 % 
-🌃 Evening                729 commits         █████████░░░░░░░░░░░░░░░░   36.40 % 
-🌙 Night                  104 commits         █░░░░░░░░░░░░░░░░░░░░░░░░   05.19 % 
+🌞 Morning                493 commits         ██████░░░░░░░░░░░░░░░░░░░   24.58 % 
+🌆 Daytime                680 commits         ████████░░░░░░░░░░░░░░░░░   33.90 % 
+🌃 Evening                729 commits         █████████░░░░░░░░░░░░░░░░   36.34 % 
+🌙 Night                  104 commits         █░░░░░░░░░░░░░░░░░░░░░░░░   05.18 % 
 ```
 📅 **I'm Most Productive on Saturday** 
 
 ```text
-Monday                   304 commits         ████░░░░░░░░░░░░░░░░░░░░░   15.18 % 
-Tuesday                  238 commits         ███░░░░░░░░░░░░░░░░░░░░░░   11.88 % 
-Wednesday                253 commits         ███░░░░░░░░░░░░░░░░░░░░░░   12.63 % 
-Thursday                 269 commits         ███░░░░░░░░░░░░░░░░░░░░░░   13.43 % 
-Friday                   299 commits         ████░░░░░░░░░░░░░░░░░░░░░   14.93 % 
-Saturday                 377 commits         █████░░░░░░░░░░░░░░░░░░░░   18.82 % 
-Sunday                   263 commits         ███░░░░░░░░░░░░░░░░░░░░░░   13.13 % 
+Monday                   304 commits         ████░░░░░░░░░░░░░░░░░░░░░   15.15 % 
+Tuesday                  238 commits         ███░░░░░░░░░░░░░░░░░░░░░░   11.86 % 
+Wednesday                253 commits         ███░░░░░░░░░░░░░░░░░░░░░░   12.61 % 
+Thursday                 272 commits         ███░░░░░░░░░░░░░░░░░░░░░░   13.56 % 
+Friday                   299 commits         ████░░░░░░░░░░░░░░░░░░░░░   14.91 % 
+Saturday                 377 commits         █████░░░░░░░░░░░░░░░░░░░░   18.79 % 
+Sunday                   263 commits         ███░░░░░░░░░░░░░░░░░░░░░░   13.11 % 
 ```
 
 
@@ -49,26 +49,26 @@ Sunday                   263 commits         ███░░░░░░░░�
 🕑︎ Time Zone: Asia/Shanghai
 
 💬 Programming Languages: 
-Other                    7 hrs 3 mins        ███████░░░░░░░░░░░░░░░░░░   27.82 % 
-JavaScript               6 hrs 58 mins       ███████░░░░░░░░░░░░░░░░░░   27.48 % 
-Markdown                 3 hrs 46 mins       ████░░░░░░░░░░░░░░░░░░░░░   14.86 % 
-CSS                      2 hrs 56 mins       ███░░░░░░░░░░░░░░░░░░░░░░   11.62 % 
-Go                       2 hrs 28 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   09.75 % 
+JavaScript               6 hrs 58 mins       ███████░░░░░░░░░░░░░░░░░░   28.96 % 
+Other                    5 hrs 45 mins       ██████░░░░░░░░░░░░░░░░░░░   23.93 % 
+Markdown                 3 hrs 46 mins       ████░░░░░░░░░░░░░░░░░░░░░   15.66 % 
+CSS                      2 hrs 56 mins       ███░░░░░░░░░░░░░░░░░░░░░░   12.25 % 
+Go                       2 hrs 28 mins       ███░░░░░░░░░░░░░░░░░░░░░░   10.27 % 
 
 🔥 Editors: 
-Codex Vscode             13 hrs 3 mins       █████████████░░░░░░░░░░░░   51.48 % 
-VS Code                  12 hrs 12 mins      ████████████░░░░░░░░░░░░░   48.11 % 
-Claude Code              6 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.42 % 
+Codex Vscode             13 hrs 3 mins       ██████████████░░░░░░░░░░░   54.25 % 
+VS Code                  10 hrs 54 mins      ███████████░░░░░░░░░░░░░░   45.31 % 
+Claude Code              6 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.44 % 
 
 🐱‍💻 Projects: 
-ai_dash_v3               13 hrs 29 mins      █████████████░░░░░░░░░░░░   53.18 % 
-my-room-in-3d            4 hrs 28 mins       ████░░░░░░░░░░░░░░░░░░░░░   17.65 % 
-Brevia                   3 hrs 43 mins       ████░░░░░░░░░░░░░░░░░░░░░   14.71 % 
-applist-app-link         47 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   03.11 % 
-bot-6                    23 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.55 % 
+ai_dash_v3               12 hrs 22 mins      █████████████░░░░░░░░░░░░   51.39 % 
+my-room-in-3d            4 hrs 28 mins       █████░░░░░░░░░░░░░░░░░░░░   18.60 % 
+Brevia                   3 hrs 33 mins       ████░░░░░░░░░░░░░░░░░░░░░   14.76 % 
+applist-app-link         47 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   03.27 % 
+bot-6                    23 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.63 % 
 
 💻 Operating System: 
-Mac                      25 hrs 22 mins      █████████████████████████   100.00 % 
+Mac                      24 hrs 4 mins       █████████████████████████   100.00 % 
 ```
 
 **I Mostly Code in Python** 
@@ -84,7 +84,7 @@ TypeScript               1 repo              █░░░░░░░░░░�
 
 
 
- Last Updated on 05/12/2026 08:19:27 UTC
+ Last Updated on 06/12/2026 08:04:41 UTC
 <!--END_SECTION:waka-->
 
 
