@@ -49,26 +49,26 @@ Sunday                   263 commits         ███░░░░░░░░�
 🕑︎ Time Zone: Asia/Shanghai
 
 💬 Programming Languages: 
-JavaScript               6 hrs 58 mins       ███████░░░░░░░░░░░░░░░░░░   28.96 % 
-Other                    5 hrs 45 mins       ██████░░░░░░░░░░░░░░░░░░░   23.93 % 
-Markdown                 3 hrs 46 mins       ████░░░░░░░░░░░░░░░░░░░░░   15.66 % 
-CSS                      2 hrs 56 mins       ███░░░░░░░░░░░░░░░░░░░░░░   12.25 % 
-Go                       2 hrs 28 mins       ███░░░░░░░░░░░░░░░░░░░░░░   10.27 % 
+JavaScript               6 hrs 26 mins       ███████░░░░░░░░░░░░░░░░░░   29.34 % 
+Other                    5 hrs 32 mins       ██████░░░░░░░░░░░░░░░░░░░   25.20 % 
+Markdown                 3 hrs 38 mins       ████░░░░░░░░░░░░░░░░░░░░░   16.57 % 
+CSS                      2 hrs 43 mins       ███░░░░░░░░░░░░░░░░░░░░░░   12.43 % 
+Go                       1 hr 48 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   08.25 % 
 
 🔥 Editors: 
-Codex Vscode             13 hrs 3 mins       ██████████████░░░░░░░░░░░   54.25 % 
-VS Code                  10 hrs 54 mins      ███████████░░░░░░░░░░░░░░   45.31 % 
-Claude Code              6 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.44 % 
+Codex Vscode             12 hrs 22 mins      ██████████████░░░░░░░░░░░   56.33 % 
+VS Code                  9 hrs 29 mins       ███████████░░░░░░░░░░░░░░   43.18 % 
+Claude Code              6 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.48 % 
 
 🐱‍💻 Projects: 
-ai_dash_v3               12 hrs 22 mins      █████████████░░░░░░░░░░░░   51.39 % 
-my-room-in-3d            4 hrs 28 mins       █████░░░░░░░░░░░░░░░░░░░░   18.60 % 
-Brevia                   3 hrs 33 mins       ████░░░░░░░░░░░░░░░░░░░░░   14.76 % 
-applist-app-link         47 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   03.27 % 
-bot-6                    23 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.63 % 
+ai_dash_v3               10 hrs 22 mins      ████████████░░░░░░░░░░░░░   47.27 % 
+my-room-in-3d            4 hrs 28 mins       █████░░░░░░░░░░░░░░░░░░░░   20.39 % 
+Brevia                   3 hrs 33 mins       ████░░░░░░░░░░░░░░░░░░░░░   16.18 % 
+applist-app-link         47 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   03.59 % 
+bot-6                    23 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.79 % 
 
 💻 Operating System: 
-Mac                      24 hrs 4 mins       █████████████████████████   100.00 % 
+Mac                      21 hrs 57 mins      █████████████████████████   100.00 % 
 ```
 
 **I Mostly Code in Python** 
@@ -84,7 +84,7 @@ TypeScript               1 repo              █░░░░░░░░░░�
 
 
 
- Last Updated on 06/12/2026 08:04:41 UTC
+ Last Updated on 07/12/2026 08:51:46 UTC
 <!--END_SECTION:waka-->
 
 
