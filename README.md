@@ -49,25 +49,25 @@ Sunday                   263 commits         ███░░░░░░░░�
 🕑︎ Time Zone: Asia/Shanghai
 
 💬 Programming Languages: 
-JavaScript               1 hr 31 mins        ███████░░░░░░░░░░░░░░░░░░   26.18 % 
-TypeScript               1 hr 26 mins        ██████░░░░░░░░░░░░░░░░░░░   24.66 % 
-Python                   57 mins             ████░░░░░░░░░░░░░░░░░░░░░   16.53 % 
-Markdown                 38 mins             ███░░░░░░░░░░░░░░░░░░░░░░   11.07 % 
-Other                    34 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   09.98 % 
+JavaScript               1 hr 31 mins        ███████░░░░░░░░░░░░░░░░░░   26.30 % 
+TypeScript               1 hr 26 mins        ██████░░░░░░░░░░░░░░░░░░░   24.76 % 
+Python                   57 mins             ████░░░░░░░░░░░░░░░░░░░░░   16.60 % 
+Markdown                 38 mins             ███░░░░░░░░░░░░░░░░░░░░░░   11.12 % 
+Other                    33 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   09.59 % 
 
 🔥 Editors: 
-VS Code                  5 hrs 24 mins       ███████████████████████░░   93.02 % 
-Codex Vscode             24 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   06.98 % 
+VS Code                  5 hrs 23 mins       ███████████████████████░░   92.99 % 
+Codex Vscode             24 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   07.01 % 
 
 🐱‍💻 Projects: 
-couple-space             1 hr 46 mins        ████████░░░░░░░░░░░░░░░░░   30.54 % 
-ai_dash_v3               1 hr 32 mins        ███████░░░░░░░░░░░░░░░░░░   26.45 % 
-投资研究                     39 mins             ███░░░░░░░░░░░░░░░░░░░░░░   11.39 % 
-Brevia                   37 mins             ███░░░░░░░░░░░░░░░░░░░░░░   10.81 % 
-RumiiMatch               27 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   07.74 % 
+couple-space             1 hr 46 mins        ████████░░░░░░░░░░░░░░░░░   30.67 % 
+ai_dash_v3               1 hr 32 mins        ███████░░░░░░░░░░░░░░░░░░   26.57 % 
+投资研究                     39 mins             ███░░░░░░░░░░░░░░░░░░░░░░   11.44 % 
+Brevia                   37 mins             ███░░░░░░░░░░░░░░░░░░░░░░   10.86 % 
+RumiiMatch               27 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   07.78 % 
 
 💻 Operating System: 
-Mac                      5 hrs 49 mins       █████████████████████████   100.00 % 
+Mac                      5 hrs 47 mins       █████████████████████████   100.00 % 
 ```
 
 **I Mostly Code in Python** 
@@ -83,7 +83,7 @@ TypeScript               1 repo              █░░░░░░░░░░�
 
 
 
- Last Updated on 13/12/2026 13:49:28 UTC
+ Last Updated on 14/12/2026 14:49:24 UTC
 <!--END_SECTION:waka-->
 
 
