@@ -49,25 +49,25 @@ Sunday                   263 commits         ███░░░░░░░░�
 🕑︎ Time Zone: Asia/Shanghai
 
 💬 Programming Languages: 
-JavaScript               1 hr 31 mins        ███████░░░░░░░░░░░░░░░░░░   26.30 % 
-TypeScript               1 hr 26 mins        ██████░░░░░░░░░░░░░░░░░░░   24.76 % 
-Python                   57 mins             ████░░░░░░░░░░░░░░░░░░░░░   16.60 % 
-Markdown                 38 mins             ███░░░░░░░░░░░░░░░░░░░░░░   11.12 % 
-Other                    33 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   09.59 % 
+YAML                     2 hrs               ████████░░░░░░░░░░░░░░░░░   33.18 % 
+Markdown                 1 hr 38 mins        ███████░░░░░░░░░░░░░░░░░░   27.15 % 
+JavaScript               57 mins             ████░░░░░░░░░░░░░░░░░░░░░   16.02 % 
+Other                    55 mins             ████░░░░░░░░░░░░░░░░░░░░░   15.37 % 
+JSON                     16 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   04.65 % 
 
 🔥 Editors: 
-VS Code                  5 hrs 23 mins       ███████████████████████░░   92.99 % 
-Codex Vscode             24 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   07.01 % 
+VS Code                  5 hrs 40 mins       ████████████████████████░   95.90 % 
+Codex Vscode             14 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   04.10 % 
 
 🐱‍💻 Projects: 
-couple-space             1 hr 46 mins        ████████░░░░░░░░░░░░░░░░░   30.67 % 
-ai_dash_v3               1 hr 32 mins        ███████░░░░░░░░░░░░░░░░░░   26.57 % 
-投资研究                     39 mins             ███░░░░░░░░░░░░░░░░░░░░░░   11.44 % 
-Brevia                   37 mins             ███░░░░░░░░░░░░░░░░░░░░░░   10.86 % 
-RumiiMatch               27 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   07.78 % 
+prototype 04             3 hrs 46 mins       ████████████████░░░░░░░░░   63.87 % 
+ai_dash_v3               53 mins             ████░░░░░░░░░░░░░░░░░░░░░   14.99 % 
+select-x20-count-distinct35 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   09.97 % 
+bang                     12 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   03.48 % 
+spark-read-textfile-oss-i9 mins              █░░░░░░░░░░░░░░░░░░░░░░░░   02.70 % 
 
 💻 Operating System: 
-Mac                      5 hrs 47 mins       █████████████████████████   100.00 % 
+Mac                      5 hrs 54 mins       █████████████████████████   100.00 % 
 ```
 
 **I Mostly Code in Python** 
@@ -83,7 +83,7 @@ TypeScript               1 repo              █░░░░░░░░░░�
 
 
 
- Last Updated on 14/12/2026 14:49:24 UTC
+ Last Updated on 15/12/2026 19:51:11 UTC
 <!--END_SECTION:waka-->
 
 
