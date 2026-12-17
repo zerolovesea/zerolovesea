@@ -49,25 +49,25 @@ Sunday                   263 commits         ███░░░░░░░░�
 🕑︎ Time Zone: Asia/Shanghai
 
 💬 Programming Languages: 
-YAML                     2 hrs               ████████░░░░░░░░░░░░░░░░░   33.18 % 
-Markdown                 1 hr 38 mins        ███████░░░░░░░░░░░░░░░░░░   27.15 % 
-JavaScript               57 mins             ████░░░░░░░░░░░░░░░░░░░░░   16.02 % 
-Other                    55 mins             ████░░░░░░░░░░░░░░░░░░░░░   15.37 % 
-JSON                     16 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   04.65 % 
+Other                    3 hrs 43 mins       █████████░░░░░░░░░░░░░░░░   35.46 % 
+YAML                     2 hrs 23 mins       ██████░░░░░░░░░░░░░░░░░░░   22.77 % 
+Markdown                 2 hrs 1 min         █████░░░░░░░░░░░░░░░░░░░░   19.38 % 
+JavaScript               1 hr 8 mins         ███░░░░░░░░░░░░░░░░░░░░░░   10.84 % 
+JSON                     46 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   07.44 % 
 
 🔥 Editors: 
-VS Code                  5 hrs 40 mins       ████████████████████████░   95.90 % 
-Codex Vscode             14 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   04.10 % 
+VS Code                  8 hrs 4 mins        ███████████████████░░░░░░   76.96 % 
+Codex Vscode             2 hrs 24 mins       ██████░░░░░░░░░░░░░░░░░░░   23.04 % 
 
 🐱‍💻 Projects: 
-prototype 04             3 hrs 46 mins       ████████████████░░░░░░░░░   63.87 % 
-ai_dash_v3               53 mins             ████░░░░░░░░░░░░░░░░░░░░░   14.99 % 
-select-x20-count-distinct35 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   09.97 % 
-bang                     12 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   03.48 % 
-spark-read-textfile-oss-i9 mins              █░░░░░░░░░░░░░░░░░░░░░░░░   02.70 % 
+prototype 04             7 hrs 2 mins        █████████████████░░░░░░░░   67.08 % 
+ai_dash_v3               1 hr 44 mins        ████░░░░░░░░░░░░░░░░░░░░░   16.62 % 
+select-x20-count-distinct35 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   05.62 % 
+z                        14 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   02.31 % 
+bang                     12 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.96 % 
 
 💻 Operating System: 
-Mac                      5 hrs 54 mins       █████████████████████████   100.00 % 
+Mac                      10 hrs 29 mins      █████████████████████████   100.00 % 
 ```
 
 **I Mostly Code in Python** 
@@ -83,7 +83,7 @@ TypeScript               1 repo              █░░░░░░░░░░�
 
 
 
- Last Updated on 16/12/2026 11:57:56 UTC
+ Last Updated on 17/12/2026 06:29:13 UTC
 <!--END_SECTION:waka-->
 
 
