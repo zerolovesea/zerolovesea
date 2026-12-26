@@ -20,7 +20,7 @@ I'm an Machine Learning engineer enthusiastic about Recommendation system/Rankin
 * Streamlit
 
 <!--START_SECTION:waka-->
-![Code Time](http://img.shields.io/badge/Code%20Time-1%2C361%20hrs%2017%20mins-blue?style=flat)
+![Code Time](http://img.shields.io/badge/Code%20Time-1%2C362%20hrs%208%20mins-blue?style=flat)
 
 **I'm an Early 🐤** 
 
@@ -49,25 +49,25 @@ Sunday                   263 commits         ███░░░░░░░░�
 🕑︎ Time Zone: Asia/Shanghai
 
 💬 Programming Languages: 
-JavaScript               8 hrs 2 mins        ████████░░░░░░░░░░░░░░░░░   33.68 % 
-Other                    5 hrs 1 min         █████░░░░░░░░░░░░░░░░░░░░   21.02 % 
-TypeScript               2 hrs 34 mins       ███░░░░░░░░░░░░░░░░░░░░░░   10.76 % 
-Markdown                 1 hr 55 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   08.04 % 
-Python                   1 hr 50 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   07.69 % 
+JavaScript               8 hrs 23 mins       ████████░░░░░░░░░░░░░░░░░   32.45 % 
+Other                    7 hrs 48 mins       ████████░░░░░░░░░░░░░░░░░   30.17 % 
+Markdown                 1 hr 51 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   07.21 % 
+C++                      1 hr 43 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   06.67 % 
+Python                   1 hr 40 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   06.50 % 
 
 🔥 Editors: 
-Codex Vscode             19 hrs 54 mins      █████████████████████░░░░   83.42 % 
-VS Code                  3 hrs 57 mins       ████░░░░░░░░░░░░░░░░░░░░░   16.58 % 
+Codex Vscode             19 hrs 2 mins       ██████████████████░░░░░░░   73.59 % 
+VS Code                  6 hrs 49 mins       ███████░░░░░░░░░░░░░░░░░░   26.41 % 
 
 🐱‍💻 Projects: 
-ReadyRec                 10 hrs 39 mins      ███████████░░░░░░░░░░░░░░   44.65 % 
-ai_dash_v3               7 hrs 18 mins       ████████░░░░░░░░░░░░░░░░░   30.62 % 
-Armageddon               2 hrs 10 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   09.08 % 
-new-chat                 57 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   04.03 % 
-select-etl-dwd-dec-tel-as23 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.63 % 
+ai_dash_v3               7 hrs 25 mins       ███████░░░░░░░░░░░░░░░░░░   28.68 % 
+ReadyRec                 5 hrs 39 mins       █████░░░░░░░░░░░░░░░░░░░░   21.88 % 
+Brevia                   3 hrs 54 mins       ████░░░░░░░░░░░░░░░░░░░░░   15.10 % 
+金枢-茅台                    2 hrs 31 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   09.78 % 
+Armageddon               2 hrs 10 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   08.38 % 
 
 💻 Operating System: 
-Mac                      23 hrs 52 mins      █████████████████████████   100.00 % 
+Mac                      25 hrs 51 mins      █████████████████████████   100.00 % 
 ```
 
 **I Mostly Code in Python** 
@@ -83,7 +83,7 @@ TypeScript               1 repo              █░░░░░░░░░░�
 
 
 
- Last Updated on 25/12/2026 06:53:12 UTC
+ Last Updated on 26/12/2026 06:34:45 UTC
 <!--END_SECTION:waka-->
 
 
