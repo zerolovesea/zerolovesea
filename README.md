@@ -49,26 +49,26 @@ Sunday                   264 commits         ███░░░░░░░░�
 🕑︎ Time Zone: Asia/Shanghai
 
 💬 Programming Languages: 
-JavaScript               16 hrs 43 mins      █████████░░░░░░░░░░░░░░░░   34.91 % 
-Other                    15 hrs 1 min        ████████░░░░░░░░░░░░░░░░░   31.39 % 
-Markdown                 6 hrs 10 mins       ███░░░░░░░░░░░░░░░░░░░░░░   12.89 % 
-CSS                      5 hrs 22 mins       ███░░░░░░░░░░░░░░░░░░░░░░   11.24 % 
-C++                      1 hr 43 mins        █░░░░░░░░░░░░░░░░░░░░░░░░   03.60 % 
+JavaScript               15 hrs 10 mins      ██████████░░░░░░░░░░░░░░░   38.73 % 
+Other                    11 hrs 3 mins       ███████░░░░░░░░░░░░░░░░░░   28.21 % 
+Markdown                 5 hrs 38 mins       ████░░░░░░░░░░░░░░░░░░░░░   14.42 % 
+CSS                      5 hrs 22 mins       ███░░░░░░░░░░░░░░░░░░░░░░   13.74 % 
+JSON                     49 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   02.11 % 
 
 🔥 Editors: 
-VS Code                  27 hrs 19 mins      ██████████████░░░░░░░░░░░   57.04 % 
-Codex Vscode             20 hrs 19 mins      ███████████░░░░░░░░░░░░░░   42.43 % 
-Claude Code              15 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.53 % 
+VS Code                  23 hrs 51 mins      ███████████████░░░░░░░░░░   60.91 % 
+Codex Vscode             15 hrs 3 mins       ██████████░░░░░░░░░░░░░░░   38.45 % 
+Claude Code              15 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.64 % 
 
 🐱‍💻 Projects: 
-Brevia                   29 hrs 38 mins      ███████████████░░░░░░░░░░   61.89 % 
-金枢-茅台                    11 hrs              ██████░░░░░░░░░░░░░░░░░░░   22.99 % 
-ai_dash_v3               1 hr 57 mins        █░░░░░░░░░░░░░░░░░░░░░░░░   04.11 % 
-bot-15                   1 hr 7 mins         █░░░░░░░░░░░░░░░░░░░░░░░░   02.34 % 
-RumiiMatch               51 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.81 % 
+Brevia                   25 hrs 44 mins      ████████████████░░░░░░░░░   65.69 % 
+金枢-茅台                    8 hrs 50 mins       ██████░░░░░░░░░░░░░░░░░░░   22.58 % 
+ai_dash_v3               1 hr 28 mins        █░░░░░░░░░░░░░░░░░░░░░░░░   03.77 % 
+bot-15                   1 hr 7 mins         █░░░░░░░░░░░░░░░░░░░░░░░░   02.86 % 
+zerolovesea.top-2.0      51 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   02.20 % 
 
 💻 Operating System: 
-Mac                      47 hrs 53 mins      █████████████████████████   100.00 % 
+Mac                      39 hrs 10 mins      █████████████████████████   100.00 % 
 ```
 
 **I Mostly Code in Python** 
@@ -84,7 +84,7 @@ TypeScript               1 repo              █░░░░░░░░░░�
 
 
 
- Last Updated on 01/01/2027 07:35:22 UTC
+ Last Updated on 02/01/2027 07:03:59 UTC
 <!--END_SECTION:waka-->
 
 
